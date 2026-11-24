@@ -77,6 +77,9 @@ DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,storage.googleapis.com
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,t3.chat
+DOMAIN-SUFFIX,t3.codes
+DOMAIN-SUFFIX,t3coderelay.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,usefathom.com
 DOMAIN-SUFFIX,workos.com
