@@ -1,11 +1,13 @@
 # UNREVIEWED upstream suggestions. Not published automatically.
 DOMAIN,ai.google.dev
+DOMAIN,aicode.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,antigravity-unleash.goog
 DOMAIN,antigravity.google
 DOMAIN,auth0.openai.com
+DOMAIN,autopush-cloudcode-pa.googleapis.com
 DOMAIN,cdn.usefathom.com
 DOMAIN,challenges.cloudflare.com
 DOMAIN,ct.sendgrid.net

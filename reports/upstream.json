@@ -2,12 +2,12 @@
   "sources": {
     "SurgeToolkit": {
       "url": "https://raw.githubusercontent.com/imetn/SurgeToolkit/main/Rules/ai.list",
-      "count": 86
+      "count": 88
     }
   },
   "errors": {
     "Yixuling": "No valid domain rules found"
   },
-  "candidate_count": 86,
+  "candidate_count": 88,
   "published_automatically": false
 }
